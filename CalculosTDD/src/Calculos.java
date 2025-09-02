@@ -32,7 +32,16 @@ public class Calculos {
      * @return cantidad de vocales
      */
     int vocales(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+        int contador = 0;
+    texto = texto.toLowerCase(); // convertir a minúsculas para simplificar
+    for (int i = 0; i < texto.length(); i++) {
+        char c = texto.charAt(i);
+        if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {
+            contador++;
+        }
+    }
+    return contador;
+
     }
 
     /**
