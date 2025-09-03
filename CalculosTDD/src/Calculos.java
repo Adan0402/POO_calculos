@@ -57,7 +57,15 @@ public class Calculos {
      * @return texto invertida
      */
     String invertir(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+       String[] palabras = texto.split(" "); 
+    String resultado = "";
+    
+    for (String palabra : palabras) {
+        resultado += new StringBuilder(palabra).reverse().toString() + " ";
+    }
+    
+    return resultado.trim();
+}
     }
 
-}
+
